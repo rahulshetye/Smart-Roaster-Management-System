@@ -9,7 +9,7 @@ No backend, no build step, no environment variables (so no `.env.example` is nee
 1. Open `index.html` in a browser (double-click is enough).
 2. Pick a month (sample data is built around **January 2027**) and press **Generate**.
 
-Deploy (free): push the folder to GitHub, then either drag it onto https://app.netlify.com/drop or enable GitHub Pages (Settings > Pages > main branch, root).
+
 
 ## What is in the sample data
 
